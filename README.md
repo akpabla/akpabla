@@ -1,9 +1,9 @@
 <div align="center">
 
-# Hi, I'm Arun K. Saini 👋
+# Hi, I'm Arun K. Saini 
 ### Technical Project Manager • Release Train Engineer • Agentic AI Builder
 
-**Bridging 13+ years of enterprise-scale delivery with rapid, AI-native execution.**  
+**Bridging 16+ years of enterprise-scale delivery with rapid, AI-native execution.**  
 *Shipping autonomous agents, Advanced RAG pipelines, and vibe-coded prototypes at startup speed—backed by Fortune 500 governance.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arun-k-saini)
