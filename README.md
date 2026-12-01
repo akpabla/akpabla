@@ -14,20 +14,20 @@
 
 ---
 
-### 🚀 The Short Version
+### Brief
 
 Most Technical PMs manage the roadmap. I **build on it**.
 
 Over the last 13+ years, I’ve led globally distributed engineering teams (60+ people across 6+ Agile squads) to deliver mission-critical platforms for enterprise leaders in banking, fintech, and healthcare. Today, I pair that enterprise delivery rigor with **Agentic AI development and Vibe Coding**—turning complex architectural concepts into working AI prototypes in hours instead of sprints.
 
-- 🤖 **Building:** Autonomous Agentic AI workflows, multi-agent systems, and practical AI tools (like *CareerCompass AI*).
-- ⚡ **Workflow:** Vibe coding rapid MVPs to validate product hypotheses, de-risk engineering backlogs, and accelerate time-to-value.
-- 🧠 **Deep Diving:** Advanced RAG architectures (BM25 hybrid search, cross-encoder reranking, context filtering, and latency optimization).
-- 🎯 **Superpower:** Translating ambiguous AI capabilities into governed, scalable, production-ready delivery pipelines.
+- **Building:** Autonomous Agentic AI workflows, multi-agent systems, and practical AI tools (like *CareerCompass AI*).
+- **Workflow:** Vibe coding rapid MVPs to validate product hypotheses, de-risk engineering backlogs, and accelerate time-to-value.
+- **Deep Diving:** Advanced RAG architectures (BM25 hybrid search, cross-encoder reranking, context filtering, and latency optimization).
+- **Superpower:** Translating ambiguous AI capabilities into governed, scalable, production-ready delivery pipelines.
 
 ---
 
-### 🛠️ Tech, AI & Delivery Stack
+### Tech, AI & Delivery Stack
 
 **AI Engineering & Vibe Coding**  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -47,7 +47,7 @@ Over the last 13+ years, I’ve led globally distributed engineering teams (60+ 
 
 ---
 
-### 💡 Why Vibe Coding + Technical PM?
+### Why Vibe Coding + Technical PM?
 
 | Traditional PM | AI-Native Technical PM (How I Work) |
 | :--- | :--- |
@@ -57,7 +57,7 @@ Over the last 13+ years, I’ve led globally distributed engineering teams (60+ 
 
 ---
 
-### 🏆 Enterprise Track Record
+### Enterprise Track Record
 
 - **Large-Scale Program Delivery:** Directed PI Planning and cross-team dependencies across 6 globally distributed Agile teams delivering banking/TCR solutions.
 - **Enterprise Consulting:** Led technical delivery and transformation initiatives for **Manulife Canada**, **Abbott Labs**, and **Novartis** (Cognizant).
@@ -65,7 +65,7 @@ Over the last 13+ years, I’ve led globally distributed engineering teams (60+ 
 
 ---
 
-### 📌 What You'll Find in My Repos
+### What You'll Find in My Repos
 
 - **Synodia:** AI-enabled PI planning, Jira-synchronized execution visibility and human-approved Jira changes.
 - **Requirements Discovery & RAG:** Evidence-linked journeys, hybrid retrieval, optional reranking and gap reviews.
@@ -78,7 +78,7 @@ Over the last 13+ years, I’ve led globally distributed engineering teams (60+ 
 
 <div align="center">
 
-### 🤝 Let's Collaborate
+### Let's Collaborate
 Interested in **Agentic AI**, **Vibe Coding**, or scaling **AI-native engineering teams**?  
 Always open to exchanging ideas, reviewing architectures, or collaborating on open-source AI builds.
 
